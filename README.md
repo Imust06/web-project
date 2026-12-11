@@ -4,7 +4,7 @@ MySQL 8.0+ schema for a multi-modal public transportation company
 (bus, tram, metro, train, ferry, cable car) with customer accounts,
 ticketing, payments, smart cards and customer support.
 
-- **Schema file:** [`database/transit_db.sql`](database/transit_db.sql)
+- **Schema file:** [`transit_db.sql`](transit_db.sql)
 - **Engine / charset:** InnoDB, `utf8mb4`
 - **Tables:** 40 · **Views:** 3 · **Triggers:** 2
 
