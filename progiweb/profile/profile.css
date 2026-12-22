@@ -1,0 +1,51 @@
+/* تنسيق واجهة الحساب: القائمة الجانبية ومفاتيح التبديل */
+
+/* مفتاح التبديل (للإعدادات) */
+.switch { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 14px 0; border-bottom: 1px solid var(--border); }
+
+.switch:last-child { border-bottom: 0; }
+
+.switch input { position: absolute; opacity: 0; }
+
+.switch__track { position: relative; flex-shrink: 0; width: 46px; height: 26px; border-radius: 999px; background: var(--border); transition: background-color 0.2s ease; cursor: pointer; }
+
+.switch__track::after { content: ""; position: absolute; top: 3px; inset-inline-start: 3px; width: 20px; height: 20px; border-radius: 50%; background: #fff; box-shadow: var(--shadow-sm); transition: inset-inline-start 0.2s ease; }
+
+.switch input:checked + .switch__track { background: var(--teal); }
+
+.switch input:checked + .switch__track::after { inset-inline-start: 23px; }
+
+.switch input:focus-visible + .switch__track { outline: 3px solid var(--amber); outline-offset: 2px; }
+
+/* ===== الملف الشخصي ===== */
+.profile-layout { display: grid; grid-template-columns: 260px 1fr; gap: 20px; align-items: start; }
+
+.profile-side { padding: 20px; }
+
+.profile-side__user { display: flex; flex-direction: column; align-items: center; gap: 6px; padding-bottom: 16px; margin-bottom: 12px; border-bottom: 1px solid var(--border); text-align: center; }
+
+.profile-side__user .avatar { width: 64px; height: 64px; font-size: 1.6rem; }
+
+.profile-nav { display: flex; flex-direction: column; gap: 4px; }
+
+.profile-nav button { display: flex; align-items: center; gap: 10px; padding: 11px 12px; border: 0; border-radius: 10px; background: none; color: var(--text); font-weight: 600; text-align: start; cursor: pointer; }
+
+.profile-nav button:hover { background: var(--surface-2); }
+
+.profile-nav button.is-active { background: rgba(32, 164, 168, 0.12); color: var(--link); }
+
+.profile-panel[hidden] { display: none; }
+
+.profile-panel h2 { margin-bottom: 4px; font-size: 1.25rem; }
+
+.profile-panel > p { margin-bottom: 20px; color: var(--muted); }
+
+.profile-layout > * { min-width: 0; }
+
+@media (max-width: 900px) {
+  .profile-layout { grid-template-columns: 1fr; }
+
+  .profile-nav { flex-direction: row; overflow-x: auto; }
+
+  .profile-nav button { white-space: nowrap; }
+}

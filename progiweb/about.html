@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>من نحن | طريقي</title>
+
+  <!-- خط Cairo العربي -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="base.css">
+  <link rel="stylesheet" href="info.css">
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</head>
+<body data-page="about">
+
+  <!-- رأس الموقع -->
+  <div id="siteHeader"></div>
+
+  <main class="container page" style="max-width:900px">
+    <div class="page-head">
+      <h1>من نحن</h1>
+      <p>منصة جزائرية لتسهيل التنقل بين المدن.</p>
+    </div>
+
+    <article class="card card--pad prose">
+      <h2>رسالتنا</h2>
+      <p>نجمع القطار والحافلة وسيارة الأجرة الجماعية في مكان واحد، لتقارن وتحجز مقعدك بسهولة وثقة دون عناء الانتقال إلى المحطة.</p>
+    </article>
+
+    <div class="feature-grid" style="grid-template-columns:repeat(3,1fr);margin-top:20px">
+      <article class="card feature">
+        <span class="feature__icon"><span data-icon="shield" data-size="24"></span></span>
+        <h3>الثقة</h3><p>معلومات واضحة عن الرحلة والسعر قبل التأكيد.</p>
+      </article>
+      <article class="card feature">
+        <span class="feature__icon"><span data-icon="clock" data-size="24"></span></span>
+        <h3>البساطة</h3><p>خطوات قليلة من البحث حتى التذكرة.</p>
+      </article>
+      <article class="card feature">
+        <span class="feature__icon"><span data-icon="pin" data-size="24"></span></span>
+        <h3>الوصول</h3><p>وجهات متعددة تغطي مدن الشمال والهضاب والجنوب.</p>
+      </article>
+    </div>
+
+    <div class="cta-band" style="margin-top:28px">
+      <div><h2>جاهز لرحلتك القادمة؟</h2><p>ابحث الآن واحجز مقعدك.</p></div>
+      <a class="btn btn--amber btn--lg" href="home/home.html">ابدأ البحث</a>
+    </div>
+  </main>
+
+  <!-- تذييل الموقع -->
+  <div id="siteFooter"></div>
+</body>
+</html>

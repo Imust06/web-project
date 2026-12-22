@@ -1,0 +1,49 @@
+/* تنسيق واجهة تفاصيل الرحلة: ملخص الرحلة، خريطة المقاعد، مسار الرحلة */
+
+.trip-hero { padding: 22px; }
+
+.trip-hero .timeline__point strong { font-size: 1.7rem; }
+
+.trip-hero__meta { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+
+
+.pax-control { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 0; }
+
+.stepper-ctl { display: inline-flex; align-items: center; gap: 10px; }
+
+.stepper-ctl button { width: 36px; height: 36px; display: grid; place-items: center; border: 1.5px solid var(--border); border-radius: 10px; background: var(--surface); cursor: pointer; }
+
+.stepper-ctl button:hover:not(:disabled) { border-color: var(--teal); color: var(--link); }
+
+.stepper-ctl button:disabled { opacity: 0.4; cursor: not-allowed; }
+
+.stepper-ctl output { min-width: 24px; text-align: center; font-weight: 800; }
+
+.hint { margin-top: 10px; font-size: 0.86rem; color: var(--muted); text-align: center; }
+
+.timeline-v { display: flex; flex-direction: column; gap: 0; }
+
+.timeline-v__item { position: relative; display: grid; grid-template-columns: 68px 1fr; gap: 14px; padding-bottom: 22px; }
+
+.timeline-v__item:last-child { padding-bottom: 0; }
+
+.timeline-v__item::before { content: ""; position: absolute; top: 14px; bottom: -2px; inset-inline-start: 82px; border-inline-start: 2px dashed var(--border); }
+
+.timeline-v__item:last-child::before { display: none; }
+
+.timeline-v__time { font-weight: 800; font-size: 1.05rem; }
+
+.timeline-v__body { position: relative; padding-inline-start: 20px; }
+
+.timeline-v__body::before { content: ""; position: absolute; top: 8px; inset-inline-start: -6px; width: 12px; height: 12px; border-radius: 50%; background: var(--teal); border: 2px solid var(--surface); }
+
+.timeline-v__body strong { display: block; }
+
+.timeline-v__body span { font-size: 0.9rem; color: var(--muted); }
+
+.policy-list { display: flex; flex-direction: column; gap: 10px; }
+
+.policy-list li { display: flex; gap: 10px; color: var(--muted); font-size: 0.94rem; }
+
+.policy-list .icon { color: var(--teal); margin-top: 3px; }
+

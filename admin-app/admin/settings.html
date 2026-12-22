@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>الإعدادات | لوحة تحكم طريقي</title>
+  <!-- تطبيق الوضع المحفوظ قبل رسم الصفحة لمنع الوميض -->
+  <script src="../shared/js/theme.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../shared/css/base.css">
+  <link rel="stylesheet" href="css/settings.css">
+</head>
+<body>
+  <div class="app-shell">
+    <!-- القائمة الجانبية والشريط العلوي يبنيهما layout.js -->
+    <aside class="sidebar" id="sidebar"></aside>
+    <div class="main">
+      <header class="topbar" id="topbar"></header>
+      <main class="page" id="page">
+        <div class="page-head"><h1>الإعدادات</h1><span class="notice">الإعدادات والمسؤولون تجريبيون ومحفوظون محلياً</span></div>
+        <form class="card" id="settings-form" novalidate>
+          <h2>الرسوم والإلغاء</h2>
+          <div class="grid-2">
+            <div class="field"><label for="fee">رسوم الخدمة (%)</label><input type="number" id="fee" min="0" max="20" step="0.5"><p class="field-error" id="fee-error"></p></div>
+            <div class="field"><label for="window">مهلة الإلغاء المجاني (ساعات قبل الرحلة)</label><input type="number" id="window" min="0" max="720"><p class="field-error" id="window-error"></p></div>
+          </div>
+          <div class="field"><label for="policy">سياسة الإلغاء</label><select id="policy"><option value="flexible">مرنة: استرجاع كامل ضمن المهلة</option><option value="moderate">متوسطة: استرجاع 50%</option><option value="strict">صارمة: بلا استرجاع</option></select></div>
+          <h2>وسائل الدفع <span class="muted">(واجهة فقط، لا دفع حقيقي)</span></h2>
+          <div class="pay-list" id="pay-list"></div>
+          <button type="submit" class="btn">حفظ الإعدادات</button>
+        </form>
+        <section class="card block">
+          <h2>حساب مدير المنصة</h2>
+          <p class="muted">للمنصة مدير واحد فقط، وبريده محدد في ملف <span class="ltr">access/access-config.js</span>. لا يمكن إنشاء مدير ثانٍ. إن نسي كلمة المرور يستعمل رمز الاستعادة من صفحة الدخول.</p>
+        </section>
+        <section class="card block"><h2>سجل النشاط</h2><div id="log-list"></div></section>
+      </main>
+    </div>
+  </div>
+  <!-- data.js الخاص بواجهة المستخدم (progiweb) يوفّر المدن والمشغّلين: ربط فقط، دون نسخه -->
+  <script src="../../progiweb/data.js"></script>
+  <script src="../shared/js/data.js"></script>
+  <script src="../shared/js/ui.js"></script>
+  <script src="../shared/js/table.js"></script>
+  <script src="../shared/js/charts.js"></script>
+  <script src="../shared/js/layout.js"></script>
+  <script src="js/settings.js"></script>
+</body>
+</html>

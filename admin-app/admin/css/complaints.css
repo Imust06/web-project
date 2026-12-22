@@ -1,0 +1,7 @@
+/* ===== تنسيق صفحة الشكاوى والدعم ===== */
+.msg { padding: 10px 14px; border-radius: 12px; margin-bottom: 10px; max-width: 90%; }
+.msg.user { background: var(--surface-2); }
+.msg.admin { background: var(--teal-bg); color: var(--teal-fg); margin-inline-start: auto; }
+.msg small { display: block; opacity: .75; margin-bottom: 2px; }
+.reply-box { margin-top: 14px; }
+.drawer-actions { display: flex; gap: 8px; margin-top: 10px; }

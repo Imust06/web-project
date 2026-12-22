@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>المساعدة والتواصل | طريقي</title>
+
+  <!-- خط Cairo العربي -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="../base.css">
+  <link rel="stylesheet" href="help.css">
+  <script src="../data.js"></script>
+  <script src="../app.js"></script>
+  <script src="help.js" defer></script>
+</head>
+<body data-page="help">
+
+  <!-- رأس الموقع -->
+  <div id="siteHeader"></div>
+
+  <main class="container page" style="max-width:900px">
+    <div class="page-head">
+      <h1>المساعدة والتواصل</h1>
+      <p>إجابات سريعة لأكثر الأسئلة شيوعاً، ونموذج للتواصل معنا.</p>
+    </div>
+
+    <!-- طرق التواصل -->
+    <div class="contact-cards">
+      <div class="card contact-card">
+        <span class="contact-card__icon"><span data-icon="mail" data-size="22"></span></span>
+        <div><strong>البريد الإلكتروني</strong><span>سيُضاف لاحقاً</span></div>
+      </div>
+      <div class="card contact-card">
+        <span class="contact-card__icon"><span data-icon="phone" data-size="22"></span></span>
+        <div><strong>الهاتف</strong><span>سيُضاف لاحقاً</span></div>
+      </div>
+      <div class="card contact-card">
+        <span class="contact-card__icon"><span data-icon="clock" data-size="22"></span></span>
+        <div><strong>ساعات الدعم</strong><span>سيُضاف لاحقاً</span></div>
+      </div>
+    </div>
+
+    <!-- الأسئلة الشائعة -->
+    <section aria-labelledby="faqTitle">
+      <h2 class="panel-title" id="faqTitle">الأسئلة الشائعة</h2>
+      <div class="faq">
+        <details open>
+          <summary>كيف أحجز رحلة؟</summary>
+          <p>ابحث عن رحلتك من الصفحة الرئيسية بتحديد المدينتين والتاريخ، ثم اختر الرحلة والمقاعد، وأدخل بيانات الركاب وأكّد الحجز. تجد تذكرتك بعدها في صفحة «حجوزاتي».</p>
+        </details>
+        <details>
+          <summary>هل أحتاج إلى حساب للحجز؟</summary>
+          <p>يمكنك تصفّح الرحلات دون حساب، لكن إتمام الحجز ومتابعة التذاكر يتطلب تسجيل الدخول.</p>
+        </details>
+        <details>
+          <summary>كيف أُلغي حجزاً؟</summary>
+          <p>من صفحة «حجوزاتي» افتح تبويب «القادمة» واضغط «إلغاء الحجز» ثم أكّد. يُنقل الحجز إلى تبويب «الملغاة».</p>
+        </details>
+        <details>
+          <summary>ما وسائل الدفع المتاحة؟</summary>
+          <p>في هذه النسخة التجريبية يتوفر خيار «الدفع عند الصعود» فقط، والدفع الإلكتروني سيُضاف لاحقاً.</p>
+        </details>
+        <details>
+          <summary>لماذا لا يتوفر القطار بين بعض المدن؟</summary>
+          <p>القطار متاح بين المدن المرتبطة بخط السكة الحديدية فقط. في بقية الوجهات تجد خيارات الحافلة وسيارة الأجرة الجماعية.</p>
+        </details>
+        <details>
+          <summary>ماذا أفعل إن لم يتوفر مقعد في الرحلة؟</summary>
+          <p>جرّب يوماً آخر من شريط الأيام في صفحة النتائج، أو اختر وسيلة نقل مختلفة بين نفس المدينتين.</p>
+        </details>
+      </div>
+    </section>
+
+    <!-- نموذج التواصل -->
+    <section class="card card--pad" style="margin-top:28px" aria-labelledby="contactTitle">
+      <h2 class="panel-title" id="contactTitle">راسلنا</h2>
+      <form id="contactForm" novalidate>
+        <div class="form-grid">
+          <div class="form-field"><label for="ctName">الاسم</label>
+            <input type="text" id="ctName" autocomplete="name">
+            <span class="field-error" id="ctNameError" role="alert"></span></div>
+          <div class="form-field"><label for="ctEmail">البريد الإلكتروني</label>
+            <input type="email" id="ctEmail" autocomplete="email" style="direction:ltr;text-align:right">
+            <span class="field-error" id="ctEmailError" role="alert"></span></div>
+          <div class="form-field span-2"><label for="ctSubject">الموضوع</label>
+            <select id="ctSubject">
+              <option>استفسار عن حجز</option>
+              <option>مشكلة تقنية</option>
+              <option>اقتراح</option>
+              <option>أخرى</option>
+            </select></div>
+          <div class="form-field span-2"><label for="ctMessage">الرسالة</label>
+            <textarea id="ctMessage"></textarea>
+            <span class="field-error" id="ctMessageError" role="alert"></span></div>
+        </div>
+        <div class="form-actions"><button type="submit" class="btn btn--primary">إرسال الرسالة</button></div>
+      </form>
+    </section>
+    <!-- رسائلك السابقة وردود الدعم عليها -->
+    <section class="card card--pad" id="myMessagesBox" style="margin-top:20px" hidden>
+      <h2 class="panel-title">رسائلك السابقة</h2>
+      <div id="myMessages"></div>
+    </section>
+  </main>
+
+  <!-- تذييل الموقع -->
+  <div id="siteFooter"></div>
+</body>
+</html>

@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>طريقي | احجز رحلتك بين المدن الجزائرية</title>
+
+  <!-- خط Cairo العربي -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+   <link rel="stylesheet" href="../base.css">
+  <link rel="stylesheet" href="home.css">
+  <script src="../data.js"></script>
+  <script src="../app.js"></script>
+  <script src="home.js" defer></script>
+</head>
+<body data-page="home">
+
+  <!-- رأس الموقع -->
+  <div id="siteHeader"></div>
+
+  <main>
+
+    <!-- مقدمة الصفحة الرئيسية -->
+    <section class="hero">
+      <div class="container hero__inner">
+        <span class="hero__eyebrow"><span data-icon="pin" data-size="16"></span> بين المدن الجزائرية</span>
+        <h1>إلى أين تريد السفر اليوم؟</h1>
+        <span class="hero__accent" aria-hidden="true"></span>
+        <p>قارن بين القطار والحافلة وسيارة الأجرة الجماعية، واحجز مقعدك في دقائق.</p>
+      </div>
+    </section>
+
+    <!-- بطاقة البحث عن رحلة -->
+    <section class="container search-wrap" aria-label="البحث عن رحلة">
+      <div class="card search-card" id="searchHost"></div>
+    </section>
+
+    <!-- الوجهات الشائعة -->
+    <section class="container section" aria-labelledby="routesTitle">
+      <div class="section__head">
+        <h2 id="routesTitle">وجهات يبحث عنها المسافرون</h2>
+        <p>اختر وجهة لتعبئة البحث تلقائياً. الأسعار تقريبية وتختلف حسب الرحلة.</p>
+      </div>
+      <div class="route-grid" id="routeGrid"></div>
+    </section>
+
+    <!-- وسائل النقل -->
+    <section class="container section" aria-labelledby="typesTitle">
+      <div class="section__head">
+        <h2 id="typesTitle">اختر وسيلة النقل المناسبة</h2>
+        <p>ثلاث وسائل لتناسب ميزانيتك ووقتك.</p>
+      </div>
+      <div class="type-grid">
+        <article class="card type-card">
+          <span class="type-card__icon"><span data-icon="train" data-size="28"></span></span>
+          <h3>القطار</h3>
+          <p>رحلة مريحة ومنتظمة بين المدن الكبرى، مع مقاعد فسيحة وإمكانية اختيار الدرجة.</p>
+          <button class="btn btn--outline btn--sm" type="button" data-pick-type="train">ابحث عن رحلات القطار</button>
+        </article>
+        <article class="card type-card">
+          <span class="type-card__icon"><span data-icon="bus" data-size="28"></span></span>
+          <h3>الحافلة</h3>
+          <p>خيار اقتصادي يغطي وجهات أكثر، مع مواعيد متعددة خلال اليوم.</p>
+          <button class="btn btn--outline btn--sm" type="button" data-pick-type="bus">ابحث عن رحلات الحافلة</button>
+        </article>
+        <article class="card type-card">
+          <span class="type-card__icon"><span data-icon="taxi" data-size="28"></span></span>
+          <h3>سيارة الأجرة الجماعية</h3>
+          <p>انطلاق سريع عند اكتمال المقاعد، مناسب للرحلات القصيرة والمتوسطة.</p>
+          <button class="btn btn--outline btn--sm" type="button" data-pick-type="taxi">ابحث عن سيارات الأجرة</button>
+        </article>
+      </div>
+    </section>
+
+    <!-- كيف تعمل المنصة -->
+    <section class="container section" aria-labelledby="stepsTitle">
+      <div class="section__head">
+        <h2 id="stepsTitle">احجز في ثلاث خطوات</h2>
+      </div>
+      <div class="steps">
+        <article class="card step">
+          <span class="step__num">1</span>
+          <h3>ابحث عن رحلتك</h3>
+          <p>حدّد مدينتي المغادرة والوصول والتاريخ، وقارن بين الرحلات المتاحة.</p>
+        </article>
+        <article class="card step">
+          <span class="step__num">2</span>
+          <h3>اختر مقعدك</h3>
+          <p>شاهد المقاعد المتاحة في الخريطة واختر ما يناسبك أنت ومرافقيك.</p>
+        </article>
+        <article class="card step">
+          <span class="step__num">3</span>
+          <h3>احصل على تذكرتك</h3>
+          <p>أكّد حجزك واحتفظ بالتذكرة في صفحة «حجوزاتي» لتعرضها عند الصعود.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- لماذا طريقي -->
+    <section class="container section" aria-labelledby="whyTitle">
+      <div class="section__head">
+        <h2 id="whyTitle">لماذا تحجز عبر طريقي؟</h2>
+      </div>
+      <div class="feature-grid">
+        <article class="card feature">
+          <span class="feature__icon"><span data-icon="search" data-size="24"></span></span>
+          <h3>مقارنة سهلة</h3>
+          <p>كل الوسائل والأسعار في صفحة واحدة مع فلاتر بسيطة.</p>
+        </article>
+        <article class="card feature">
+          <span class="feature__icon"><span data-icon="seat" data-size="24"></span></span>
+          <h3>اختيار المقعد</h3>
+          <p>خريطة مقاعد واضحة تُظهر المتاح والمحجوز.</p>
+        </article>
+        <article class="card feature">
+          <span class="feature__icon"><span data-icon="clock" data-size="24"></span></span>
+          <h3>توفير للوقت</h3>
+          <p>احجز من هاتفك دون الوقوف في الطوابير.</p>
+        </article>
+        <article class="card feature">
+          <span class="feature__icon"><span data-icon="headset" data-size="24"></span></span>
+          <h3>مساعدة متاحة</h3>
+          <p>أسئلة شائعة ونموذج تواصل لأي استفسار.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- دعوة لإنشاء حساب -->
+    <section class="container section" id="ctaSection">
+      <div class="cta-band">
+        <div>
+          <h2>تابع رحلاتك في مكان واحد</h2>
+          <p>أنشئ حساباً لحفظ حجوزاتك وتذاكرك.</p>
+        </div>
+        <a class="btn btn--amber btn--lg" href="../signup/register.html">إنشاء حساب مجاني</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- تذييل الموقع -->
+  <div id="siteFooter"></div>
+</body>
+</html>

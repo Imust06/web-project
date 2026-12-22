@@ -1,0 +1,12 @@
+/* تنسيق الصفحات التعريفية: الشروط ومن نحن */
+
+/* نصوص الصفحات التعريفية */
+.prose h2 { margin: 22px 0 8px; font-size: 1.2rem; }
+
+.prose h2:first-child { margin-top: 0; }
+
+.prose p { color: var(--muted); }
+
+.prose ul { padding-inline-start: 20px; list-style: disc; color: var(--muted); }
+
+.prose li { margin-bottom: 6px; }

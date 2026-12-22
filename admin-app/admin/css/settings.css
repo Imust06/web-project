@@ -1,0 +1,8 @@
+/* ===== تنسيق صفحة الإعدادات ===== */
+.card h2 { font-size: 17px; margin-top: 4px; }
+.block { margin-top: 16px; }
+.pay-list { display: flex; flex-wrap: wrap; gap: 8px 24px; margin-bottom: 16px; }
+.pay-list label { display: inline-flex; align-items: center; gap: 8px; cursor: pointer; }
+.log-item { padding: 8px 0; border-top: 1px solid var(--border); }
+.log-item:first-child { border-top: 0; }
+.drawer-actions { display: flex; gap: 8px; margin-top: 12px; }

@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>حسابي | طريقي</title>
+
+  <!-- خط Cairo العربي -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="../base.css">
+  <link rel="stylesheet" href="profile.css">
+  <script src="../data.js"></script>
+  <script src="../app.js"></script>
+  <script src="profile.js" defer></script>
+</head>
+<body data-page="profile">
+
+  <!-- رأس الموقع -->
+  <div id="siteHeader"></div>
+
+  <main class="container page">
+    <div class="page-head">
+      <h1>حسابي</h1>
+      <p>أدر بياناتك الشخصية وتفضيلاتك.</p>
+    </div>
+
+    <div class="profile-layout">
+
+      <!-- القائمة الجانبية -->
+      <aside class="card profile-side">
+        <div class="profile-side__user">
+          <span class="avatar" id="sideAvatar"></span>
+          <strong id="sideName"></strong>
+          <span class="muted" id="sideEmail" style="font-size:.88rem"></span>
+        </div>
+        <nav class="profile-nav" aria-label="أقسام الحساب">
+          <button type="button" class="is-active" data-panel="info"><span data-icon="user" data-size="18"></span> المعلومات الشخصية</button>
+          <button type="button" data-panel="prefs"><span data-icon="star" data-size="18"></span> التفضيلات</button>
+          <button type="button" data-panel="security"><span data-icon="shield" data-size="18"></span> الأمان</button>
+          <button type="button" id="profileLogout"><span data-icon="logout" data-size="18"></span> تسجيل الخروج</button>
+        </nav>
+      </aside>
+
+      <div>
+        <!-- المعلومات الشخصية -->
+        <section class="card card--pad profile-panel" id="panel-info">
+          <h2>المعلومات الشخصية</h2>
+          <p>تُستخدم هذه البيانات لتعبئة نموذج الحجز تلقائياً.</p>
+          <form id="infoForm" novalidate>
+            <div class="form-grid">
+              <div class="form-field span-2"><label for="pfName">الاسم الكامل</label>
+                <input type="text" id="pfName" autocomplete="name">
+                <span class="field-error" id="pfNameError" role="alert"></span></div>
+              <div class="form-field"><label for="pfEmail">البريد الإلكتروني</label>
+                <input type="email" id="pfEmail" autocomplete="email" style="direction:ltr;text-align:right">
+                <span class="field-error" id="pfEmailError" role="alert"></span></div>
+              <div class="form-field"><label for="pfPhone">رقم الهاتف</label>
+                <input type="tel" id="pfPhone" inputmode="tel" autocomplete="tel" placeholder="05 55 00 00 00">
+                <span class="field-error" id="pfPhoneError" role="alert"></span></div>
+              <div class="form-field span-2"><label for="pfWilaya">الولاية</label>
+                <select id="pfWilaya"></select></div>
+            </div>
+            <div class="form-actions"><button type="submit" class="btn btn--primary">حفظ التغييرات</button></div>
+          </form>
+        </section>
+
+        <!-- التفضيلات -->
+        <section class="card card--pad profile-panel" id="panel-prefs" hidden>
+          <h2>التفضيلات</h2>
+          <p>خصّص تجربتك. تُحفظ التفضيلات في هذا المتصفح.</p>
+          <div class="form-grid" style="margin-bottom:12px">
+            <div class="form-field span-2"><label for="pfDefaultType">وسيلة النقل المفضلة</label>
+              <select id="pfDefaultType">
+                <option value="all">بلا تفضيل</option>
+                <option value="train">القطار</option>
+                <option value="bus">الحافلة</option>
+                <option value="taxi">سيارة الأجرة الجماعية</option>
+              </select></div>
+          </div>
+          <label class="switch"><span><strong>تنبيهات الرحلات</strong><br><small class="muted">تذكير قبل موعد رحلتك.</small></span>
+            <input type="checkbox" id="prefReminders"><span class="switch__track"></span></label>
+          <label class="switch"><span><strong>العروض والأخبار</strong><br><small class="muted">رسائل عن الوجهات والعروض.</small></span>
+            <input type="checkbox" id="prefOffers"><span class="switch__track"></span></label>
+          <div class="form-actions"><button type="button" class="btn btn--primary" id="savePrefs">حفظ التفضيلات</button></div>
+        </section>
+
+        <!-- الأمان -->
+        <section class="card card--pad profile-panel" id="panel-security" hidden>
+          <h2>الأمان</h2>
+          <p>تغيير كلمة المرور. هذه واجهة تجريبية ولا تُحفظ كلمات المرور.</p>
+          <form id="passwordForm" novalidate>
+            <div class="form-grid">
+              <div class="form-field span-2"><label for="pwCurrent">كلمة المرور الحالية</label>
+                <input type="password" id="pwCurrent" autocomplete="current-password">
+                <span class="field-error" id="pwCurrentError" role="alert"></span></div>
+              <div class="form-field"><label for="pwNew">كلمة المرور الجديدة</label>
+                <input type="password" id="pwNew" autocomplete="new-password">
+                <span class="field-error" id="pwNewError" role="alert"></span></div>
+              <div class="form-field"><label for="pwConfirm">تأكيد كلمة المرور</label>
+                <input type="password" id="pwConfirm" autocomplete="new-password">
+                <span class="field-error" id="pwConfirmError" role="alert"></span></div>
+            </div>
+            <div class="form-actions"><button type="submit" class="btn btn--primary">تحديث كلمة المرور</button></div>
+          </form>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <!-- تذييل الموقع -->
+  <div id="siteFooter"></div>
+</body>
+</html>

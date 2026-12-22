@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>حجوزاتي | طريقي</title>
+
+  <!-- خط Cairo العربي -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="../base.css">
+  <link rel="stylesheet" href="bookings.css">
+  <script src="../data.js"></script>
+  <script src="../app.js"></script>
+  <script src="../qr.js"></script>
+  <script src="bookings.js" defer></script>
+</head>
+<body data-page="bookings">
+
+  <!-- رأس الموقع -->
+  <div id="siteHeader"></div>
+
+  <main class="container page" style="max-width:900px">
+    <div class="page-head">
+      <h1>حجوزاتي</h1>
+      <p>تابع رحلاتك القادمة وراجع رحلاتك السابقة.</p>
+    </div>
+
+    <!-- تبويبات الحالة -->
+    <div class="tabs" role="tablist" id="tabs" aria-label="حالة الحجوزات"></div>
+
+    <!-- قائمة الحجوزات -->
+    <div class="trip-list" id="bookingList" aria-live="polite"></div>
+  </main>
+
+  <!-- تذييل الموقع -->
+  <div id="siteFooter"></div>
+</body>
+</html>

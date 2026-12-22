@@ -1,0 +1,15 @@
+/* ===== إضافات واجهة المحطة (فوق shared/css/base.css) ===== */
+.topbar-title { font-size: 16px; }
+.brand small { font-weight: 600; font-size: 12px; margin-inline-start: 6px; }
+.scan-box { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 18px; }
+.scan-box input { flex: 1 1 260px; font-size: 18px; direction: ltr; text-align: left; letter-spacing: 0.04em; }
+.verdict { padding: 18px 20px; border-radius: 14px; font-weight: 800; font-size: 18px; margin-bottom: 14px; }
+.verdict--good { background: var(--green-bg); color: var(--green); }
+.verdict--warn { background: var(--amber-bg); color: var(--amber-fg); }
+.verdict--bad { background: var(--red-bg); color: var(--red); }
+.manifest { list-style: none; margin: 0; padding: 0; }
+.manifest li { display: flex; justify-content: space-between; padding: 8px 0; border-bottom: 1px dashed var(--border); }
+.actions-row { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 16px; }
+.cam-box video { width: 100%; max-width: 420px; border-radius: 12px; background: #000; }
+.empty-box { padding: 36px 16px; text-align: center; color: var(--muted); }
+.section-title { font-size: 18px; margin: 22px 0 12px; }

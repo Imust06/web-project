@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>نتائج البحث | طريقي</title>
+
+  <!-- خط Cairo العربي -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="../base.css">
+  <link rel="stylesheet" href="search.css">
+  <script src="../data.js"></script>
+  <script src="../app.js"></script>
+  <script src="search.js" defer></script>
+</head>
+<body data-page="search">
+
+  <!-- رأس الموقع -->
+  <div id="siteHeader"></div>
+
+  <main class="container page">
+
+    <!-- شريط الخطوات -->
+    <div id="stepper"></div>
+
+    <!-- تعديل البحث -->
+    <div class="card search-card search-card--compact" id="searchHost"></div>
+
+    <!-- شريط الأيام -->
+    <div class="date-strip" id="dateStrip" aria-label="أيام السفر"></div>
+
+    <div class="results-layout">
+
+      <!-- عوامل التصفية -->
+      <aside class="card filters" id="filters" aria-label="تصفية النتائج">
+        <div class="filters__head">
+          <h2>تصفية النتائج</h2>
+          <button type="button" class="link-btn" id="resetFilters">إعادة الضبط</button>
+        </div>
+
+        <div class="filter-group">
+          <h3>وسيلة النقل</h3>
+          <label class="check"><input type="checkbox" name="type" value="train"> <span>القطار</span></label>
+          <label class="check"><input type="checkbox" name="type" value="bus"> <span>الحافلة</span></label>
+          <label class="check"><input type="checkbox" name="type" value="taxi"> <span>سيارة الأجرة الجماعية</span></label>
+        </div>
+
+        <div class="filter-group">
+          <h3>وقت الانطلاق</h3>
+          <label class="check"><input type="checkbox" name="time" value="night"> <span>فجراً (00:00 - 05:59)</span></label>
+          <label class="check"><input type="checkbox" name="time" value="morning"> <span>صباحاً (06:00 - 11:59)</span></label>
+          <label class="check"><input type="checkbox" name="time" value="afternoon"> <span>بعد الظهر (12:00 - 17:59)</span></label>
+          <label class="check"><input type="checkbox" name="time" value="evening"> <span>مساءً (18:00 - 23:59)</span></label>
+        </div>
+
+        <div class="filter-group">
+          <h3>أقصى سعر</h3>
+          <input class="range" type="range" id="priceRange" aria-label="أقصى سعر">
+          <div class="range-values"><span id="priceMin"></span><strong id="priceCurrent"></strong></div>
+        </div>
+
+        <div class="filter-group">
+          <label class="check"><input type="checkbox" id="onlyAvailable"> <span>إخفاء الرحلات المكتملة</span></label>
+        </div>
+      </aside>
+
+      <!-- قائمة النتائج -->
+      <section class="results" aria-live="polite">
+        <div class="results__head">
+          <h1 id="resultsTitle"></h1>
+          <div class="sort">
+            <button type="button" class="btn btn--outline btn--sm filters-toggle" id="filtersToggle"></button>
+            <label for="sortSelect">الترتيب:</label>
+            <select id="sortSelect">
+              <option value="earliest">الأبكر انطلاقاً</option>
+              <option value="cheapest">الأرخص</option>
+              <option value="shortest">الأسرع</option>
+            </select>
+          </div>
+        </div>
+        <div class="trip-list" id="tripList"></div>
+      </section>
+    </div>
+  </main>
+
+  <!-- تذييل الموقع -->
+  <div id="siteFooter"></div>
+</body>
+</html>

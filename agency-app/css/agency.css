@@ -1,0 +1,23 @@
+/* ===== إضافات خاصة بلوحة الوكالة (فوق shared/css/base.css) ===== */
+.topbar-title { font-size: 16px; }
+.brand small { font-weight: 600; font-size: 12px; margin-inline-start: 6px; }
+.notice--warn { margin-bottom: 16px; padding: 12px 16px; border-radius: 10px; background: var(--amber-bg); color: var(--amber-fg); font-weight: 700; display: block; }
+.kpis { margin-bottom: 20px; }
+.section-title { font-size: 18px; margin: 26px 0 12px; display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
+.day-chips { display: flex; flex-wrap: wrap; gap: 4px; }
+.day-chip { padding: 1px 8px; border-radius: 999px; font-size: 12px; font-weight: 700; background: var(--teal-bg); color: var(--teal-fg); }
+.days-pick { display: grid; grid-template-columns: repeat(auto-fill, minmax(96px, 1fr)); gap: 8px; }
+.days-pick label { display: flex; align-items: center; gap: 6px; margin: 0; padding: 8px 10px; border: 1px solid var(--border); border-radius: 10px; background: var(--surface-2); font-weight: 600; cursor: pointer; }
+.days-pick input { width: auto; min-height: 0; }
+.form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0 14px; }
+.form-grid .span-2 { grid-column: 1 / -1; }
+.field .check { display: flex; align-items: center; gap: 8px; font-weight: 600; }
+.field .check input { width: auto; min-height: 0; }
+.empty-box { padding: 36px 16px; text-align: center; color: var(--muted); }
+.manifest li { display: flex; justify-content: space-between; padding: 8px 0; border-bottom: 1px dashed var(--border); }
+.manifest { list-style: none; margin: 0; padding: 0; }
+@media (max-width: 560px) { .form-grid { grid-template-columns: 1fr; } }
+@media print { .sidebar, .topbar, .page-head .btn, .drawer-head button, .no-print { display: none !important; } .overlay { position: static; background: none; } .drawer { box-shadow: none; width: 100%; } }
+
+.time-pick { display: flex; align-items: center; gap: 6px; }
+.time-pick select { flex: 1; }
