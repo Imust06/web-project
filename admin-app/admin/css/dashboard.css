@@ -1,0 +1,17 @@
+/* ===== تنسيق صفحة نظرة عامة ===== */
+.stats { margin-bottom: 16px; }
+.stat-label { color: var(--muted); font-weight: 600; }
+.stat-note { font-size: 13px; margin-top: 2px; color: var(--muted); }
+.dash-block { margin-bottom: 16px; }
+.dash-block h2 { font-size: 17px; margin-bottom: 12px; }
+
+/* أكثر المسارات طلباً */
+.rank-row { display: grid; grid-template-columns: 1fr auto; gap: 4px 10px; padding: 8px 0; border-top: 1px solid var(--border); }
+.rank-row:first-of-type { border-top: 0; }
+.rank-bar { grid-column: 1 / -1; height: 6px; border-radius: 3px; background: var(--surface-2); overflow: hidden; }
+.rank-bar span { display: block; height: 100%; background: var(--teal); }
+
+/* التنبيهات */
+.alert-item { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 10px 12px; border-radius: 10px; background: var(--amber-bg); color: var(--amber-fg); margin-bottom: 8px; text-decoration: none; font-weight: 600; }
+.alert-item:hover { filter: brightness(.97); }
+.table-wrap.compact { max-height: none; }

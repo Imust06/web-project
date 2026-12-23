@@ -1,0 +1,3 @@
+/* ===== تنسيق صفحة التقارير ===== */
+.toolbar label { display: inline-flex; align-items: center; gap: 6px; }
+.report-block { margin-bottom: 16px; }

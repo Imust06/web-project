@@ -1,0 +1,4 @@
+/* ===== تنسيق صفحة المستخدمين ===== */
+.drawer-section { margin-top: 18px; }
+.drawer-section h3 { font-size: 15px; }
+.drawer-actions { display: flex; gap: 8px; margin-top: 16px; }

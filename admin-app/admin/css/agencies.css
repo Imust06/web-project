@@ -1,0 +1,3 @@
+/* ===== تنسيق صفحة الوكالات ===== */
+.drawer-actions { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 16px; }
+.plain-list { margin: 0; padding-inline-start: 18px; line-height: 1.9; }

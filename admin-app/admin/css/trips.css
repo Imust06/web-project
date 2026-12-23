@@ -1,0 +1,4 @@
+/* ===== تنسيق صفحة الرحلات ===== */
+.seat-bar { height: 12px; border-radius: 6px; background: var(--surface-2); overflow: hidden; margin: 6px 0; }
+.seat-bar span { display: block; height: 100%; background: var(--teal); }
+.drawer-actions { display: flex; gap: 8px; margin-top: 16px; }

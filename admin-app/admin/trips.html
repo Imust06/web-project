@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>الرحلات | لوحة تحكم طريقي</title>
+  <!-- تطبيق الوضع المحفوظ قبل رسم الصفحة لمنع الوميض -->
+  <script src="../shared/js/theme.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../shared/css/base.css">
+  <link rel="stylesheet" href="css/trips.css">
+</head>
+<body>
+  <div class="app-shell">
+    <!-- القائمة الجانبية والشريط العلوي يبنيهما layout.js -->
+    <aside class="sidebar" id="sidebar"></aside>
+    <div class="main">
+      <header class="topbar" id="topbar"></header>
+      <main class="page" id="page">
+        <div class="page-head"><h1>الرحلات</h1></div>
+        <div class="toolbar">
+          <input type="search" id="search" placeholder="بحث بالمسار أو الوكالة" aria-label="بحث في الرحلات">
+          <select id="agency-filter" aria-label="الوكالة"></select>
+          <select id="type-filter" aria-label="النوع"><option value="">كل الأنواع</option><option value="train">قطار</option><option value="bus">حافلة</option><option value="taxi">سيارة أجرة جماعية</option></select>
+          <select id="status-filter" aria-label="الحالة"><option value="">كل الحالات</option><option value="scheduled">مجدولة</option><option value="ongoing">قيد التنفيذ</option><option value="completed">منتهية</option><option value="cancelled">ملغاة</option></select>
+          <input type="date" id="date-filter" aria-label="التاريخ">
+          <button type="button" class="btn btn-outline" id="reset-btn">مسح التصفية</button>
+        </div>
+        <div id="trips-table"></div>
+      </main>
+    </div>
+  </div>
+  <!-- data.js الخاص بواجهة المستخدم (progiweb) يوفّر المدن والمشغّلين: ربط فقط، دون نسخه -->
+  <script src="../../progiweb/data.js"></script>
+  <script src="../shared/js/data.js"></script>
+  <script src="../shared/js/ui.js"></script>
+  <script src="../shared/js/table.js"></script>
+  <script src="../shared/js/layout.js"></script>
+  <script src="js/trips.js"></script>
+</body>
+</html>
